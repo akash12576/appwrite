@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@tabler/icons": "^3.55.0",
     "appwrite": "^29.2.0",
     "immer": "^11.2.13",
     "node-appwrite": "^31.2.0",
